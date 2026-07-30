@@ -1,0 +1,8 @@
+File Analyzer Project Notes
+
+The analyzer reads text files and reports useful file statistics.
+The analyzer can also search text and scan a directory.
+Modern C++ makes filesystem operations portable and expressive.
+
+Testing matters. Clear errors matter. Readable reports matter.
+This portfolio project demonstrates C++, CMake, testing, and command-line design.
